@@ -1,12 +1,3 @@
-const express = require('express');
-const app = express();
-
-const port = process.env.PORT || 3000;
-app.get('/', (req, res) => res.send('ok'));
-
-app.listen(port, '0.0.0.0', () => {
-  console.log(`Server listening on 0.0.0.0:${port}`);
-});
 const qrcode = require('qrcode-terminal');
 const { Client } = require('whatsapp-web.js');
 
@@ -178,4 +169,5 @@ async function sendTypingThenSend(chat, userId, mensagem) {
     await delay(1500);
     await client.sendMessage(userId, mensagem);
 }
+
 
